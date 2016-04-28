@@ -1,1 +1,1 @@
-Welcome to the test wiki! - CReated by Santhosh
+Welcome to the test wiki! - Created by Santhosh
